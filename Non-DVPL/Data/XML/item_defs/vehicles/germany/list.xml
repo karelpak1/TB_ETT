@@ -2218,4 +2218,23 @@
 		</combatRole>
 		<configurationModes>development production</configurationModes>
 	</G164_Kpz_Pr68P_26>
+	<G176_Jagdpanzer_E90>
+		<id>117</id>
+		<userString>#germany_vehicles:G176_Jagdpanzer_E90</userString>
+		<shortUserString>#germany_vehicles:G176_Jagdpanzer_E90_short</shortUserString>
+		<description>#germany_vehicles:G176_Jagdpanzer_E90_descr</description>
+		<price>10000<gold/>
+		</price>
+		<enrichmentPermanentCost>0</enrichmentPermanentCost>
+		<notInShop>false</notInShop>
+		<tags>AT-SPG heavyAT-SPG InGame noRating noTournaments</tags>
+		<level>9</level>
+		<combatRole>
+			<arcade>close_support</arcade>
+			<hellgames>hunter_2</hellgames>
+			<lunar>moon_rover</lunar>
+			<gravitizing>gravitizing_hunter</gravitizing>
+		</combatRole>
+		<configurationModes>development production</configurationModes>
+	</G176_Jagdpanzer_E90>
 </root>

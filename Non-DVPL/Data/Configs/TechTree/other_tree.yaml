@@ -17,10 +17,12 @@ tanks:
         position: [5, 23]
     Oth26_StrvM42HW:
         position: [5, 24]
-    Oth51_LV4:
+    Oth76_DS5068_Quartz:
         position: [5, 25]
-    Oth60_MB43:
+    Oth51_LV4:
         position: [5, 26]
+    Oth60_MB43:
+        position: [5, 27]
 #<!-- TIER_6 -->
     Oth33_Blizzard_BP:
         position: [6, 20]
@@ -32,10 +34,12 @@ tanks:
         position: [6, 23]
     Oth18_BDT-5B:
         position: [6, 24]
-    Oth50_LV7:
+    Oth75_DS5085_Amethyst:
         position: [6, 25]
-    Oth59_MB48:
+    Oth50_LV7:
         position: [6, 26]
+    Oth59_MB48:
+        position: [6, 27]
 #<!-- TIER_7 -->
     Oth20_M4FL10:
         position: [7, 1]
@@ -85,10 +89,12 @@ tanks:
         position: [7, 23]
     Oth42_ForestWitch_HW23:
         position: [7, 24]
-    Oth49_LV90:
+    Oth74_DS5100_Tourmaline:
         position: [7, 25]
-    Oth58_MB15:
+    Oth49_LV90:
         position: [7, 26]
+    Oth58_MB15:
+        position: [7, 27]
 #<!-- TIER_8 -->
     Oth37_T26_E4_SuperPershing_S1:
         position: [8, 15]
@@ -110,10 +116,12 @@ tanks:
         position: [8, 23]
     Oth43_WZ-122_2_Werewolf:
         position: [8, 24]
-    Oth48_LV500:
+    Oth73_DS5151_Malachite:
         position: [8, 25]
-    Oth57_MB73:
+    Oth48_LV500:
         position: [8, 26]
+    Oth57_MB73:
+        position: [8, 27]
 #<!-- TIER_9 -->
     Oth65_LKpz_70K:
         position: [9, 21]
@@ -123,20 +131,22 @@ tanks:
         position: [9, 23]
     Oth69_LV915:
         position: [9, 24]
-    Oth47_LV750:
+    Oth72_DS5204_Garnet:
         position: [9, 25]
-    Oth56_MB35:
+    Oth47_LV750:
         position: [9, 26]
+    Oth56_MB35:
+        position: [9, 27]
 #<!-- TIER_10 -->
-    Oth71_DS5642_Obsidian:
-        position: [10, 21]
     Oth79_LV1154:
         position: [10, 22]
     Oth68_MB85:
         position: [10, 23]
     Oth001_Protheus:
         position: [10, 24]
-    Oth46_LV1300:
+    Oth71_DS5642_Obsidian:
         position: [10, 25]
-    Oth55_MB64:
+    Oth46_LV1300:
         position: [10, 26]
+    Oth55_MB64:
+        position: [10, 27]

@@ -1265,11 +1265,9 @@
 		<userString>#other_vehicles:Oth71_DS5642_Obsidian</userString>
 		<shortUserString>#other_vehicles:Oth71_DS5642_Obsidian_short</shortUserString>
 		<description>#other_vehicles:Oth71_DS5642_Obsidian_descr</description>
-		<price>30000<gold/>
-		</price>
+		<price>6100000</price>
 		<enrichmentPermanentCost>0</enrichmentPermanentCost>
-		<notInShop>false</notInShop>
-		<tags>AT-SPG mediumAT-SPG fictional InGame noRating</tags>
+		<tags>AT-SPG mediumAT-SPG fictional noTournaments</tags>
 		<level>10</level>
 		<combatRole>
 			<arcade>long_support</arcade>
@@ -1279,6 +1277,91 @@
 		</combatRole>
 		<configurationModes>development production</configurationModes>
 	</Oth71_DS5642_Obsidian>
+	<Oth72_DS5204_Garnet>
+		<id>77</id>
+		<userString>#other_vehicles:Oth72_DS5204_Garnet</userString>
+		<shortUserString>#other_vehicles:Oth72_DS5204_Garnet_short</shortUserString>
+		<description>#other_vehicles:Oth72_DS5204_Garnet_descr</description>
+		<price>3670000</price>
+		<enrichmentPermanentCost>0</enrichmentPermanentCost>
+		<tags>AT-SPG mediumAT-SPG fictional noTournaments</tags>
+		<level>9</level>
+		<combatRole>
+			<arcade>long_support</arcade>
+			<hellgames>hunter</hellgames>
+			<lunar>moon_rover</lunar>
+			<gravitizing>hunter</gravitizing>
+		</combatRole>
+		<configurationModes>development production</configurationModes>
+	</Oth72_DS5204_Garnet>
+	<Oth73_DS5151_Malachite>
+		<id>78</id>
+		<userString>#other_vehicles:Oth73_DS5151_Malachite</userString>
+		<shortUserString>#other_vehicles:Oth73_DS5151_Malachite_short</shortUserString>
+		<description>#other_vehicles:Oth73_DS5151_Malachite_descr</description>
+		<price>2570000</price>
+		<enrichmentPermanentCost>14000</enrichmentPermanentCost>
+		<tags>AT-SPG mediumAT-SPG fictional noTournaments</tags>
+		<level>8</level>
+		<combatRole>
+			<arcade>long_support</arcade>
+			<hellgames>hunter</hellgames>
+			<lunar>moon_rover</lunar>
+			<gravitizing>hunter</gravitizing>
+		</combatRole>
+		<configurationModes>development production</configurationModes>
+	</Oth73_DS5151_Malachite>
+	<Oth74_DS5100_Tourmaline>
+		<id>79</id>
+		<userString>#other_vehicles:Oth74_DS5100_Tourmaline</userString>
+		<shortUserString>#other_vehicles:Oth74_DS5100_Tourmaline_short</shortUserString>
+		<description>#other_vehicles:Oth74_DS5100_Tourmaline_descr</description>
+		<price>1400000</price>
+		<enrichmentPermanentCost>10700</enrichmentPermanentCost>
+		<tags>AT-SPG lightAT-SPG fictional noTournaments</tags>
+		<level>7</level>
+		<combatRole>
+			<arcade>long_support</arcade>
+			<hellgames>hunter</hellgames>
+			<lunar>moon_rover</lunar>
+			<gravitizing>hunter</gravitizing>
+		</combatRole>
+		<configurationModes>development production</configurationModes>
+	</Oth74_DS5100_Tourmaline>
+	<Oth75_DS5085_Amethyst>
+		<id>80</id>
+		<userString>#other_vehicles:Oth75_DS5085_Amethyst</userString>
+		<shortUserString>#other_vehicles:Oth75_DS5085_Amethyst_short</shortUserString>
+		<description>#other_vehicles:Oth75_DS5085_Amethyst_descr</description>
+		<price>900000</price>
+		<enrichmentPermanentCost>4800</enrichmentPermanentCost>
+		<tags>AT-SPG lightAT-SPG fictional noTournaments</tags>
+		<level>6</level>
+		<combatRole>
+			<arcade>long_support</arcade>
+			<hellgames>hunter</hellgames>
+			<lunar>moon_rover</lunar>
+			<gravitizing>hunter</gravitizing>
+		</combatRole>
+		<configurationModes>development production</configurationModes>
+	</Oth75_DS5085_Amethyst>
+	<Oth76_DS5068_Quartz>
+		<id>81</id>
+		<userString>#other_vehicles:Oth76_DS5068_Quartz</userString>
+		<shortUserString>#other_vehicles:Oth76_DS5068_Quartz_short</shortUserString>
+		<description>#other_vehicles:Oth76_DS5068_Quartz_descr</description>
+		<price>400000</price>
+		<enrichmentPermanentCost>3400</enrichmentPermanentCost>
+		<tags>AT-SPG lightAT-SPG fictional noTournaments</tags>
+		<level>5</level>
+		<combatRole>
+			<arcade>long_support</arcade>
+			<hellgames>hunter</hellgames>
+			<lunar>moon_rover</lunar>
+			<gravitizing>hunter</gravitizing>
+		</combatRole>
+		<configurationModes>development production</configurationModes>
+	</Oth76_DS5068_Quartz>
 	<Oth78_HWT26>
 		<id>82</id>
 		<userString>#other_vehicles:Oth78_HWT26</userString>

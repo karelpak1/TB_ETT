@@ -195,6 +195,8 @@ tanks:
         position: [8, 27]
 #<!-- TIER_9 -->
     E75_CL:
+        position: [9, 15]
+    G176_Jagdpanzer_E90:
         position: [9, 16]
     G_KpfPz_70:
         position: [9, 17]
